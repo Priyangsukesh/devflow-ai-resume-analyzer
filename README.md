@@ -12,6 +12,14 @@ An AI-powered Resume Analyzer built using Next.js, React, FastAPI, and Python.
 * Resume improvement suggestions
 * Responsive dashboard UI
 
+## Dashboard picture
+<img width="967" height="436" alt="dashboard" src="https://github.com/user-attachments/assets/daa384de-35e3-40da-820f-255e6a33133d" />
+
+## Resume checking results picture
+<img width="1481" height="815" alt="result" src="https://github.com/user-attachments/assets/ef2cd95c-d07e-4028-b846-eef6f6335a8c" />
+
+
+
 ## Tech Stack
 
 ### Frontend

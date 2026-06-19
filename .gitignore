@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Next.js
+devflow-ai/node_modules/
+devflow-ai/.next/
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
